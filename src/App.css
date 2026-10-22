@@ -1,0 +1,11 @@
+.storefront { width: 100%; min-height: 100svh; }
+.configuration-state {
+  width: min(100%, 42rem);
+  margin-inline: auto;
+  padding: 2rem 1.25rem;
+  line-height: 1.6;
+}
+.configuration-state h1 { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.2; }
+@media (min-width: 768px) {
+  .configuration-state { padding-block: 4rem; }
+}
