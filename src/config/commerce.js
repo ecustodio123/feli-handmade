@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import { isValidWhatsAppPhone } from '@ecustodio123/kafka-commerce'
 
-// Único punto de conexión. La API 0.3.0 recibe storeId, no slug.
+// CommerceStore recibe el identificador de la tienda en storeId.
 export const commerceConfig = {
   supabaseUrl: import.meta.env.VITE_CUEVA_SUPABASE_URL?.trim() ?? '',
   supabaseKey: import.meta.env.VITE_CUEVA_SUPABASE_PUBLISHABLE_KEY?.trim() ?? '',
